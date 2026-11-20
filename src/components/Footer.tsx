@@ -120,7 +120,7 @@ export default function Footer() {
             <br />
             Designed and created by{" "}
             <a
-              href="https://linkhaus.ro"
+              href="https://linkhaus.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-u-white/65 underline decoration-u-white/25 underline-offset-2 hover:text-u-yellow"
