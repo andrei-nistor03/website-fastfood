@@ -5,7 +5,7 @@ import MetaPixel from "@/components/MetaPixel";
 import CookieConsent from "@/components/CookieConsent";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://utopiafriedchicken.ro"),
+  metadataBase: new URL("https://www.utopiafriedchicken.ro"),
   title: "Utopia Fried Chicken — Pui prăjit. Fără scuze.",
   description:
     "Pui prăjit făcut cum trebuie, în Arad și Timișoara. Burgeri, buckets, aripioare și crispy strips. Porții oneste, servit repede.",
@@ -15,7 +15,6 @@ export const metadata: Metadata = {
     locale: "ro_RO",
     type: "website",
   },
-  icons: { icon: { url: "/brand/m-stand.svg", type: "image/svg+xml" } },
 };
 
 export const viewport: Viewport = {
