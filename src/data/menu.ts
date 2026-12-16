@@ -192,6 +192,18 @@ export const categories: Category[] = [
             desc: "chiflă · crispy strips crocant · sos trufe · dublu cheddar · ceapă crocantă · castraveți murați",
             price: "28.99 lei",
           },
+          {
+            slug: "feta-crispy-burger",
+            name: "Feta Crispy",
+            desc: "chiflă · crispy strips crocant · cremă de feta · castraveți murați",
+            price: "28.99 lei",
+          },
+          {
+            slug: "honey-feta-crispy-burger",
+            name: "Honey Feta Crispy",
+            desc: "chiflă · crispy strips glazurat cu miere · cremă de feta · castraveți murați",
+            price: "28.99 lei",
+          },
         ],
       },
     ],
