@@ -36,6 +36,11 @@ export default function Footer() {
                     Despre
                   </a>
                 </li>
+                <li>
+                  <a href="/#franciza" className="hover:text-u-yellow">
+                    Franciză
+                  </a>
+                </li>
               </ul>
             </div>
             <div>

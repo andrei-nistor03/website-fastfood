@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import CopyEmail from "@/components/CopyEmail";
 import LegalPage from "@/components/LegalPage";
 import RecipeSection from "@/components/RecipeSection";
 import { ALLERGEN_NAMES } from "@/data/allergens";
@@ -212,14 +213,8 @@ export default function AlergeniPage() {
           personalul înainte de a comanda.
         </p>
         <p>
-          Pentru întrebări legate de acest document, ne poți scrie la{" "}
-          <a
-            href="mailto:contact@utopiafriedchicken.ro"
-            className="text-u-red underline underline-offset-2 hover:text-u-ink"
-          >
-            contact@utopiafriedchicken.ro
-          </a>
-          .
+          Pentru întrebări legate de acest document, ne poți scrie la:
+          <CopyEmail className="text-u-red hover:text-u-ink" />
         </p>
         <p className="text-[0.85rem] italic text-u-ink/55">
           Data întocmirii: 17 octombrie 2026. Valabil din: 17.10.2026.

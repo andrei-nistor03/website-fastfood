@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import CopyEmail from "@/components/CopyEmail";
 import LegalPage from "@/components/LegalPage";
 
 export const metadata: Metadata = {
@@ -88,14 +89,8 @@ export default function PoliticaDeConfidentialitatePage() {
         <h2>7. Contact</h2>
         <p>
           Pentru orice solicitare legată de datele tale personale, ne poți
-          scrie la{" "}
-          <a
-            href="mailto:contact@utopiafriedchicken.ro"
-            className="text-u-red underline underline-offset-2 hover:text-u-ink"
-          >
-            contact@utopiafriedchicken.ro
-          </a>
-          .
+          scrie la:
+          <CopyEmail className="text-u-red hover:text-u-ink" />
         </p>
       </div>
     </LegalPage>

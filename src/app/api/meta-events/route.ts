@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createHash } from "node:crypto";
+import { clientIp } from "@/lib/clientIp";
 import { CONSENT_COOKIE } from "@/lib/consent";
 
 /**
@@ -38,12 +39,6 @@ function str(value: unknown, max: number) {
   return typeof value === "string" && value.length > 0 && value.length <= max
     ? value
     : undefined;
-}
-
-function clientIp(req: NextRequest) {
-  const forwarded = req.headers.get("x-forwarded-for");
-  if (forwarded) return forwarded.split(",")[0].trim();
-  return req.headers.get("x-real-ip") ?? undefined;
 }
 
 export async function POST(req: NextRequest) {

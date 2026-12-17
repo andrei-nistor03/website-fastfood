@@ -9,6 +9,7 @@ const NAV = [
   { href: "#meniu", label: "Meniu" },
   { href: "#locatii", label: "Locații" },
   { href: "#despre", label: "Despre" },
+  { href: "#franciza", label: "Franciză" },
 ];
 
 export default function Header() {
